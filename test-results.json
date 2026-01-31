@@ -1,0 +1,1385 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\HP\\Desktop\\New folder (3)\\playwright-thanglish-tests\\playwright.config.js",
+    "rootDir": "C:/Users/HP/Desktop/New folder (3)/playwright-thanglish-tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/HP/Desktop/New folder (3)/playwright-thanglish-tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/HP/Desktop/New folder (3)/playwright-thanglish-tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests.spec.js",
+      "file": "tests.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Thanglish to Tamil Conversion Tests",
+          "file": "tests.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Pos_Fun_0001: Greeting, S, Simple sentence",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14364,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"kaalai vandanangal\" → \"kaalai வந்தனங்கள்\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:57:12.539Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-ff425ebf4069772c7160",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0002: Future tense, S, Simple",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14735,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"naan pallikku poi varen\" → \"naan பள்ளிக்கு பொய் வரேன்\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:57:27.714Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-9c64ab4f4ffdb5314efc",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0003: Question, S",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17887,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"unga veedu malaikkaalathula eppadi irukku?\" → \"உங்க வீடு மழைக்காலத்துல எப்படி இருக்கு?\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:57:42.700Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-4335523b63f60b1fd189",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0004: Interrogative, S",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16172,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"pottiyyil jeyikkanumna enna seyyanum?\" → \"pottiyyil ஜெயிக்கணும்னா என்ன செய்யணும்?\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:58:00.798Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-fe64626f4ca3e64e662b",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0005: Mixed English, S",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17135,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"please oru cup coffee kudunga\" → \"please oru கப் காபி kudunga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:58:17.101Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-66821d321a3d9acd9467",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0006: Plural, Future, M",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13955,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"naanga poi dinner saappiduvom\" → \"naanga poi டின்னை saappiduvom\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:58:34.392Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-379433886e63b27bb2d7",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0007: Negative, Imperative",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11345,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"avanga varaadheenga\" → \"avanga varaadheenga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:58:48.441Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-72270578ecf985e66c2a",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0008: Past tense, S",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13473,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"ivan poyi ponaan\" → \"ivan poyi ponaan\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:58:59.887Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-508cdccb98d200a64fb4",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0009: Polite imperative",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12010,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"appadi sollunga\" → \"appadi sollunga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:59:13.447Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-b2b659ec5a41898ba392",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0010: Praise, informal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13089,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"romba nalla irukku\" → \"romba nalla irukku\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:59:25.540Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-1587bc2be8d463eaaa34",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0011: Pronoun variation, question",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13140,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"unga name enna?\" → \"unga name enna?\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:59:38.722Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-f11688c66e62a4c8804d",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0012: Date, numbers",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14272,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"idhu 25/12/2025 la nadakkum\" → \"idhu ௨௫/௧௨/௨௦௨௫ ல nadakkum\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T06:59:51.990Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-1563b5bb1ddc703a05bc",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0013: Units mixed English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14060,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"oru kilo rice venum\" → \"oru kilo rice venum\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:00:06.356Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-bf69132acbfa54e4fc11",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0014: Family word, informal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12371,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"amma kitta sollu\" → \"அம்மா கிட்ட sollu\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:00:20.508Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-62d600e9a82993abd630",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0015: Mixed English, request",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16646,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"aiya, pass the file send pannunga\" → \"aiya, பாஸ் தி பைலை சென்ட் pannunga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:00:32.972Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-a5aa7f983e478a716257",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0016: Promise, S",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11019,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"solli tharen\" → \"solli tharen\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:00:49.719Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-3110d9f13deed35f221f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0017: Conditional, complex",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11433,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"nalla irundha dhan\" → \"nalla இருந்த dhan\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:01:00.844Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-335b54d7ab83a088f9da",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0018: Negative clause, compound",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15379,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"enna solra? adhu sari illa\" → \"enna சொல்ற? அது சரி illa\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:01:12.353Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-ad6774347c6caeea968f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0019: Brand term preservation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13075,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"wifi password enna?\" → \"wifi password enna?\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:01:27.830Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-9d928ae2cfbe2d4a8b20",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0020: Plural pronoun",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12350,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"ivaanga ellam vanga\" → \"இவங்க எல்லாம் vanga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:01:41.005Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-3cba04dfcf673b48f3e9",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0021: Repeated/emphasis",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13021,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"sokku sokku sollu\" → \"சொக்கு சொக்கு sollu\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:01:53.446Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-af9f585d13a090feec5d",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0022: Joined words stress test",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11295,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"mamagedharayanavaa\" → \"mamagedharayanavaa\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:02:06.560Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-8bd2c09b2ff292bdff0c",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0023: Time format preservation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13362,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"3.30 PM kku vanunga\" → \"3.௩௦ பின் க்கு vanunga\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:02:17.960Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-1b9c745635a9a10fba11",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Pos_Fun_0024: Place names preserved",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16199,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Converted: \"unga office Colombo la irukku\" → \"unga office கொலோம்போ ல irukku\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:02:31.423Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-32314e31d072123665b7",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0001: Chat shorthand not supported",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10976,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"thx machan\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:02:47.731Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-2f05802839f471766fe9",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0002: SMS shorthand should be invalid for accuracy tests",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11740,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"u r coming\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:02:58.805Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-2688bc2a3738842b109f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0003: Excess punctuation robustness",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11088,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"matta poyi??!!\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:03:10.631Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-bbcd01cd933feead27b4",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0004: Empty/spaces only input",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14656,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:03:21.790Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-d4ca6609afd1a1c1395b",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0005: Different language input",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9950,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"konnichiwa\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:03:36.549Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-c93b3a22a6f6a89a0641",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0006: Numbers-only input",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9416,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"1234567890\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:03:46.614Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-2485e0ec721e98e4a5b8",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0007: Trailing spaces and slang",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14386,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"appatta sirri,\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:03:56.115Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-71c0543031ecf468403f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0008: Irregular spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12530,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"naanga  aah?\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:04:10.603Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-81287ae9f828b587428f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0009: Symbols only",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22933,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"@@@###\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:04:23.235Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-9acce81db21350666e71",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            },
+            {
+              "title": "Neg_Fun_0010: Excessively long joined token causing failures",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20405,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Edge case handled: \"veryveryverylongveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryvery\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T07:04:46.267Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f6bd81a7b59176588a9b-e57ff166b7a45ae1a37f",
+              "file": "tests.spec.js",
+              "line": 15,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T06:57:07.341Z",
+    "duration": 480467.146,
+    "expected": 34,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

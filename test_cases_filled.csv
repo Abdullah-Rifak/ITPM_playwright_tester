@@ -1,35 +1,35 @@
 TC ID,Test case name,Input length type,Input,Expected output,Actual output,Status,Accuracy justification/Description of issue type,What is covered by the test
-Pos_Fun_0001,Greeting - vanakkam,S,vanakkam,வணக்கம்,,,Accuracy validation,Greeting / request / response; Simple sentence
-Pos_Fun_0002,Future tense - naan poi varen,S,naan poi varen,நான் போய் வரேன்,,,Accuracy validation,Future tense; Simple sentence
-Pos_Fun_0003,Question - unga veedu eppadi irukku?,S,unga veedu eppadi irukku?,உங்க வீடு எப்படி இருக்கு?,,,Accuracy validation,Interrogative (question)
-Pos_Fun_0004,Question - enna seyyanum?,S,enna seyyanum?,என்ன செய்யணும்?,,,Accuracy validation,Interrogative (question)
-Pos_Fun_0005,Mixed English - please oru cup...,S,please oru cup coffee kudunga,Please ஒரு cup coffee குடுங்க,,,Robustness validation,Mixed Thanglish + English
-Pos_Fun_0006,Plural future - naanga poi...,M,naanga poi dinner saappiduvom,நாங்கள் போய் டின்னர் சாப்பிடுவோம்,,,Accuracy validation,Plural; Future tense
-Pos_Fun_0007,Negative imperative - avanga varaadheenga,S,avanga varaadheenga,அவர்கள் வராதீங்க,,,Accuracy validation,Negation; Imperative
-Pos_Fun_0008,Past tense - ivan poyi ponaan,S,ivan poyi ponaan,இவன் போய் போனான்,,,Accuracy validation,Past tense
-Pos_Fun_0009,Polite imperative - appadi sollunga,S,appadi sollunga,அப்படி சொல்லுங்க,,,Accuracy validation,Polite phrasing
-Pos_Fun_0010,Informal praise - romba nalla irukku,S,romba nalla irukku,ரொம்ப நல்லா இருக்கு,,,Accuracy validation,Informal/slang
-Pos_Fun_0011,Pronoun question - unga name enna?,S,unga name enna?,உங்க பெயர் என்ன?,,,Accuracy validation,Pronoun variation
-Pos_Fun_0012,Date in sentence,M,idhu 25/12/2025 la nadakkum,இது 25/12/2025 ல நடக்கும்,,,Accuracy validation,Dates and numbers
-Pos_Fun_0013,Units mixed - oru kilo rice venum,S,oru kilo rice venum,ஒரு கிலோ rice வேண்டும்,,,Accuracy validation,Units; Mixed English
-Pos_Fun_0014,Family - amma kitta sollu,S,amma kitta sollu,அம்மா கிட்ட சொலு,,,Accuracy validation,Daily language
-Pos_Fun_0015,Request mixed English,M,aiya, pass the file send pannunga,ஐயா, pass the file send பண்ணுங்க,,,Robustness,Mixed English; Request
-Pos_Fun_0016,Promise - solli tharen,S,solli tharen,சொல்லி தரேன்,,,Accuracy validation,Simple sentence
-Pos_Fun_0017,Conditional - nalla irundha dhan,M,nalla irundha dhan,நல்ல இருந்தா தான்,,,Accuracy validation,Complex sentence; Condition
-Pos_Fun_0018,Compound negative,M,enna solra? adhu sari illa,என்ன சொல்ற? அது சரி இல்ல,,,Accuracy validation,Compound sentence; Negation
-Pos_Fun_0019,Brand - wifi password enna?,S,wifi password enna?,WiFi password என்ன?,,,Accuracy validation,Names/places/common English words
-Pos_Fun_0020,Plural pronoun - ivaanga ellam vanga,S,ivaanga ellam vanga,இவங்களெல்லாம் வாங்க,,,Accuracy validation,Plural form
-Pos_Fun_0021,Repeated words - sokku sokku sollu,S,sokku sokku sollu,சொக்கு சொக்கு சொல்லு,,,Accuracy validation,Repeated/emphasis
-Pos_Fun_0022,Joined words stress test,L,mamagedharayanavaa,மாமகேதராயநாவா,,,Robustness,Joined vs segmented words
-Pos_Fun_0023,Time format - 3.30 PM kku vanunga,S,3.30 PM kku vanunga,3.30 PM க்கு வங்க,,,Accuracy validation,Time formats
-Pos_Fun_0024,Place names preserved,S,unga office Colombo la irukku,உங்க office Colombo ல இருக்க,,,Accuracy validation,Names / places / common English words
-Neg_Fun_0001,Chat shorthand - thx machan,S,thx machan,,,Manual,Negative/edge case: shorthand not supported,Slang / informal language
-Neg_Fun_0002,SMS shorthand - u r coming,S,u r coming,,,Manual,Short-hand SMS not supported,Typographical error handling
-Neg_Fun_0003,Excess punctuation - matta poyi??!!,S,matta poyi??!!,,,Manual,Punctuation robustness,Punctuation / numbers
-Neg_Fun_0004,Spaces only - empty input,S,"     ",,,Manual,Empty input handling,Empty/cleared input handling
-Neg_Fun_0005,Other language - konnichiwa,S,konnichiwa,,,Manual,Different language input,Mixed Thanglish + English
-Neg_Fun_0006,Numbers only - 1234567890,S,1234567890,,,Manual,Numeric-only input,Punctuation / numbers
-Neg_Fun_0007,Trailing spaces - appatta sirri, S,appatta sirri,  ,,,Manual,Trailing spaces; slang,Formatting (spaces / line breaks / paragraph)
-Neg_Fun_0008,Irregular spacing - naanga  aah?,S,"naanga  aah?",,,,Manual,Irregular spacing,Formatting (spaces / line breaks / paragraph)
-Neg_Fun_0009,Symbols only - @@@###,S,@@@###,,,Manual,Symbols-only input,Punctuation / numbers
-Neg_Fun_0010,Excessively long token,L,veryveryverylongveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryvery, ,,,Manual,Excessively long joined token causing failures,Input length variation
+Pos_Fun_0001,Greeting,S,kaalai vandanangal,காலை வந்தனங்கள்,,,Accuracy validation,Greeting
+Pos_Fun_0002,Future tense,M,naan pallikku poi varen,நான் பள்ளிக்கு போய் வரேன்,,,Accuracy validation,Future tense
+Pos_Fun_0003,Question,L,unga veedu malaikkaalathula eppadi irukku?,உங்க வீடு மழைக்காலத்துல எப்படி இருக்கு?,,,Accuracy validation,Question
+Pos_Fun_0004,Interrogative,M,pottiyyil jeyikkanumna enna seyyanum?,போட்டியில் ஜெயிக்கணும்னா என்ன செய்யணும்?,,,Accuracy validation,Interrogative
+Pos_Fun_0005,Mixed English,L,please oru cup coffee kudunga,Please ஒரு cup coffee குடுங்க,,,Accuracy validation,Mixed English
+Pos_Fun_0006,Plural,M,naanga poi dinner saappiduvom,நாங்கள் போய் டின்னர் சாப்பிடுவோம்,,,Accuracy validation,Plural
+Pos_Fun_0007,Negative,M,avanga weetuku vara venam,அவங்க வீட்டுக்கு வர வேணாம்,,,Accuracy validation,Negative
+Pos_Fun_0008,Past tense,L,ivan kadaikku pencil vaanga ponaan,இவன் கடைக்கு  பென்சில் வாங்க போனான்,,,Accuracy validation,Past tense
+Pos_Fun_0009,Polite imperative,S,appadi sollunga,அப்படி சொல்லுங்க,,,Accuracy validation,Polite imperative
+Pos_Fun_0010,Praise,M,romba nalla irukku,ரொம்ப நல்லா இருக்கு,,,Accuracy validation,Praise
+Pos_Fun_0011,Pronoun variation,L,unga appa unga thangaikku enna name waicthaanga?,உங்க அப்பா உங்க தங்கைக்கு என்ன name வைச்சாங்க,,,Accuracy validation,Pronoun variation
+Pos_Fun_0012,Date,M,idhu 25/12/2025 la nadakkum,இது 25/12/2025 ல நடக்கும்,,,Accuracy validation,Date
+Pos_Fun_0013,Units mixed English,M,oru kilo rice venum,ஒரு கிலோ rice வேண்டும்,,,Accuracy validation,Units mixed English
+Pos_Fun_0014,Family word,M,amma kitta sollu,அம்மா கிட்ட சொலு,,,Accuracy validation,Family word
+Pos_Fun_0015,Mixed English,L,"aiya, pass the file send pannunga","ஐயா, pass the file send பண்ணுங்க",,,Accuracy validation,Mixed English
+Pos_Fun_0016,Promise,L,unakku eppadi exam la pass panra endu solrean,உனக்கு எப்படி exam ல pass பண்ற எண்டு சொல்றேன்,,,Accuracy validation,Promise
+Pos_Fun_0017,Conditional,M,nalla irundha dhan,நல்ல இருந்தா தான்,,,Accuracy validation,Conditional
+Pos_Fun_0018,Negative clause,L,enna solra? adhu sari illa,என்ன சொல்ற? அது சரி இல்ல,,,Accuracy validation,Negative clause
+Pos_Fun_0019,Brand term preservation,M,wifi password enna?,WiFi password என்ன?,,,Accuracy validation,Brand term preservation
+Pos_Fun_0020,Plural pronoun,L,ivanga ellam unga kalyaanthukku wandaanga,இவங்க எல்லாம் உங்க கல்யாணத்துக்கு வந்தாங்க,,,Accuracy validation,Plural pronoun
+Pos_Fun_0021,Repeated/emphasis,M,sokku sokku sollu,சொக்கு சொக்கு சொல்லு,,,Accuracy validation,Repeated/emphasis
+Pos_Fun_0022,Joined words stress test,S,mamagedharayanavaa,மாமகேதராயநாவா,,,Accuracy validation,Joined words stress test
+Pos_Fun_0023,Time format preservation,M,3.30 PM kku vanunga,3.30 PM க்கு வங்க,,,Accuracy validation,Time format preservation
+Pos_Fun_0024,Place names preserved,L,unga office Colombo la irukku,உங்க office Colombo ல இருக்க,,,Accuracy validation,Place names preserved
+Neg_Fun_0001,Chat shorthand not supported,S,thx machan,,,,Negative/edge case validation,Chat shorthand not supported
+Neg_Fun_0002,SMS shorthand should be invalid for accuracy tests,M,u r coming,,,,Negative/edge case validation,SMS shorthand should be invalid for accuracy tests
+Neg_Fun_0003,Excess punctuation robustness,S,matta poyi??!!,,,,Negative/edge case validation,Excess punctuation robustness
+Neg_Fun_0004,Empty/spaces only input,S,,,,,Negative/edge case validation,Empty/spaces only input
+Neg_Fun_0005,Different language input,S,konnichiwa,,,,Negative/edge case validation,Different language input
+Neg_Fun_0006,Numbers-only input,S,1234567890,,,,Negative/edge case validation,Numbers-only input
+Neg_Fun_0007,Trailing spaces and slang,S,"appatta sirri,",,,,Negative/edge case validation,Trailing spaces and slang
+Neg_Fun_0008,Irregular spacing,S,naanga  aah?,,,,Negative/edge case validation,Irregular spacing
+Neg_Fun_0009,Symbols only,S,@@@###,,,,Negative/edge case validation,Symbols only
+Neg_Fun_0010,Excessively long joined token causing failures,S,veryveryverylongveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryvery,,,,Negative/edge case validation,Excessively long joined token causing failures
