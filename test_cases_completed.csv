@@ -1,0 +1,35 @@
+TC ID,Test case name,Input,Expected output,Actual output,Status,Accuracy justification/Description of issue,What is covered by the test
+Pos_Fun_0001,"Greeting, S, Simple sentence",vanakkam,வணக்கம்,vanakkam,Fail,Actual output lacks Tamil conversion or differs significantly.,"Greeting, S, Simple sentence"
+Pos_Fun_0002,"Future tense, S, Simple",naan poi varen,நான் போய் வரேன்,naan poi varen,Fail,Actual output lacks Tamil conversion or differs significantly.,"Future tense, S, Simple"
+Pos_Fun_0003,"Question, S",unga veedu eppadi irukku?,உங்க வீடு எப்படி இருக்கு?,unga veedu eppadi irukku?,Fail,Actual output lacks Tamil conversion or differs significantly.,"Question, S"
+Pos_Fun_0004,"Interrogative, S",enna seyyanum?,என்ன செய்யணும்?,enna seyyanum?,Fail,Actual output lacks Tamil conversion or differs significantly.,"Interrogative, S"
+Pos_Fun_0005,"Mixed English, S",please oru cup coffee kudunga,Please ஒரு cup coffee குடுங்க,please oru cup coffee kudunga,Fail,Actual output lacks Tamil conversion or differs significantly.,"Mixed English, S"
+Pos_Fun_0006,"Plural, Future, M",naanga poi dinner saappiduvom,நாங்கள் போய் டின்னர் சாப்பிடுவோம்,naanga poi டின்னை saappiduvom,Pass,Conversion successful: Tamil characters detected in output.,"Plural, Future, M"
+Pos_Fun_0007,"Negative, Imperative",avanga varaadheenga,அவர்கள் வராதீங்க,அவங்க varaadheenga,Pass,Conversion successful: Tamil characters detected in output.,"Negative, Imperative"
+Pos_Fun_0008,"Past tense, S",ivan poyi ponaan,இவன் போய் போனான்,ivan போயி ponaan,Pass,Conversion successful: Tamil characters detected in output.,"Past tense, S"
+Pos_Fun_0009,Polite imperative,appadi sollunga,அப்படி சொல்லுங்க,appadi sollunga,Fail,Actual output lacks Tamil conversion or differs significantly.,Polite imperative
+Pos_Fun_0010,"Praise, informal",romba nalla irukku,ரொம்ப நல்லா இருக்கு,romba நல்ல irukku,Pass,Conversion successful: Tamil characters detected in output.,"Praise, informal"
+Pos_Fun_0011,"Pronoun variation, question",unga name enna?,உங்க பெயர் என்ன?,unga நமே என்ன?,Pass,Conversion successful: Tamil characters detected in output.,"Pronoun variation, question"
+Pos_Fun_0012,"Date, numbers",idhu 25/12/2025 la nadakkum,இது 25/12/2025 ல நடக்கும்,idhu 25/12/௨௦௨௫ ல nadakkum,Pass,Conversion successful: Tamil characters detected in output.,"Date, numbers"
+Pos_Fun_0013,Units mixed English,oru kilo rice venum,ஒரு கிலோ rice வேண்டும்,oru kilo ரைஸ் venum,Pass,Conversion successful: Tamil characters detected in output.,Units mixed English
+Pos_Fun_0014,"Family word, informal",amma kitta sollu,அம்மா கிட்ட சொலு,amma kitta sollu,Fail,Actual output lacks Tamil conversion or differs significantly.,"Family word, informal"
+Pos_Fun_0015,"Mixed English, request","aiya, pass the file send pannunga","ஐயா, pass the file send பண்ணுங்க","aiya, pass தி பைலை சென்ட் pannunga",Pass,Conversion successful: Tamil characters detected in output.,"Mixed English, request"
+Pos_Fun_0016,"Promise, S",solli tharen,சொல்லி தரேன்,சொல்லி tharen,Pass,Conversion successful: Tamil characters detected in output.,"Promise, S"
+Pos_Fun_0017,"Conditional, complex",nalla irundha dhan,நல்ல இருந்தா தான்,நல்ல இருந்த dhan,Pass,Conversion successful: Tamil characters detected in output.,"Conditional, complex"
+Pos_Fun_0018,"Negative clause, compound",enna solra? adhu sari illa,என்ன சொல்ற? அது சரி இல்ல,enna சொல்ற? அது சரி illa,Pass,Conversion successful: Tamil characters detected in output.,"Negative clause, compound"
+Pos_Fun_0019,Brand term preservation,wifi password enna?,WiFi password என்ன?,விபி பச்ச்வோர்து என்ன?,Pass,Conversion successful: Tamil characters detected in output.,Brand term preservation
+Pos_Fun_0020,Plural pronoun,ivaanga ellam vanga,இவங்களெல்லாம் வாங்க,இவங்க எல்லாம் vanga,Pass,Conversion successful: Tamil characters detected in output.,Plural pronoun
+Pos_Fun_0021,Repeated/emphasis,sokku sokku sollu,சொக்கு சொக்கு சொல்லு,சொக்கு சொக்கு sollu,Pass,Conversion successful: Tamil characters detected in output.,Repeated/emphasis
+Pos_Fun_0022,Joined words stress test,mamagedharayanavaa,மாமகேதராயநாவா,mamagedharayanavaa,Fail,Actual output lacks Tamil conversion or differs significantly.,Joined words stress test
+Pos_Fun_0023,Time format preservation,3.30 PM kku vanunga,3.30 PM க்கு வங்க,3.30 பின் க்கு vanunga,Pass,Conversion successful: Tamil characters detected in output.,Time format preservation
+Pos_Fun_0024,Place names preserved,unga office Colombo la irukku,உங்க office Colombo ல இருக்க,unga ஆபீஸ் கொலோம்போ ல irukku,Pass,Conversion successful: Tamil characters detected in output.,Place names preserved
+Neg_Fun_0001,Chat shorthand not supported,thx machan,,thx machan,Pass,Negative test: no conversion occurred (as expected).,Chat shorthand not supported
+Neg_Fun_0002,SMS shorthand should be invalid for accuracy tests,u r coming,,u r coming,Pass,Negative test: no conversion occurred (as expected).,SMS shorthand should be invalid for accuracy tests
+Neg_Fun_0003,Excess punctuation robustness,matta poyi??!!,,மட்ட போயி??!!,Fail,Unexpected conversion in edge/negative test.,Excess punctuation robustness
+Neg_Fun_0004,Empty/spaces only input,     ,,,Pass,Negative test: no conversion occurred (as expected).,Empty/spaces only input
+Neg_Fun_0005,Different language input,konnichiwa,,konnichiwa,Pass,Negative test: no conversion occurred (as expected).,Different language input
+Neg_Fun_0006,Numbers-only input,1234567890,,1234567890,Pass,Negative test: no conversion occurred (as expected).,Numbers-only input
+Neg_Fun_0007,Trailing spaces and slang,"appatta sirri,  ",,"அப்பாட்ட சிற்றி,",Fail,Unexpected conversion in edge/negative test.,Trailing spaces and slang
+Neg_Fun_0008,Irregular spacing,naanga  aah?,,naanga  ஆஹ்?,Fail,Unexpected conversion in edge/negative test.,Irregular spacing
+Neg_Fun_0009,Symbols only,@@@###,,@@@###,Pass,Negative test: no conversion occurred (as expected).,Symbols only
+Neg_Fun_0010,Excessively long joined token causing failures,veryveryverylongveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryvery,,veryveryverylongveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryveryvery,Pass,Negative test: no conversion occurred (as expected).,Excessively long joined token causing failures

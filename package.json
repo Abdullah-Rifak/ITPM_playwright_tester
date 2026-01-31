@@ -1,0 +1,13 @@
+{
+  "name": "playwright-thanglish-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node ./run-tests.js",
+    "install-browser": "playwright install --with-deps"
+  },
+  "dependencies": {
+    "playwright": "^1.41.0",
+    "csv-writer": "^1.6.0"
+  }
+}
